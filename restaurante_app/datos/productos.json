@@ -1,0 +1,18 @@
+[
+    {
+        "tipo": "producto",
+        "codigo": "00001",
+        "nombre": "Arroz con Pollo",
+        "categoria": "Arroces",
+        "precio": 2.5
+    },
+    {
+        "tipo": "bebida",
+        "codigo": "B0001",
+        "nombre": "Coca-Cola",
+        "categoria": "Gaseosas",
+        "precio": 1.25,
+        "tamano": "1 Litro",
+        "envase": "Desechable"
+    }
+]
